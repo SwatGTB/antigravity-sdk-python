@@ -1,1 +1,11 @@
+# Task agent add-on
 
+This repository now includes a minimal JavaScript/Node.js agent example in
+`node-agent.mjs`, with setup information in `NODEJS.md`. It uses Gemini to
+propose a plan and requires user confirmation before its sole supported local
+action: creating a note in `./agent-data/notes/`. It does not execute arbitrary
+commands or write to arbitrary paths.
+
+The main SDK remains Python. Install the optional Node example's dependency
+with `npm install` and run it using `npm run agent -- "your task"` after setting
+`GEMINI_API_KEY`.
